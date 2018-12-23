@@ -1,4 +1,4 @@
-# christmas Time – Font
+# Christmas Time – Font
 
 Für den Schriftzug wurde folgender "Google Fonts Font" benutzt:
 [Google Fonts – Pacifico](https://fonts.google.com/specimen/Pacifico)
