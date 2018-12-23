@@ -8,5 +8,5 @@ Die Uhr beinhaltet folgende Elemente:
 * "Christmas Time" Font - Dekoratives Element ohne Funtkion.
 
 
-Klicke auf die Elemente um mehr über ihre Funktion zu erfahren.
+Klicke auf die Elemente um mehr über deren Funktion zu erfahren.
 
