@@ -2,7 +2,7 @@
 **Wie die Uhr genau funktioniert und wie sie gelesen wird**
 
 Die Uhr beinhaltet folgende Elemente:
-*  [Sekunden](https://github.com/NMA93/p5_watch/wiki/Schneeflocken)- Dargestellt durch die Schneeflocken.
+*  [Sekunden](https://github.com/NMA93/p5_watch/wiki/01_Sekunden)- Dargestellt durch die Schneeflocken.
 * [Minuten](https://github.com/NMA93/p5_watch/wiki/02_Minuten) - Stellen den steigenden Schneepegel dar.
 * [Stunden](https://github.com/NMA93/p5_watch/wiki/03_Stunden) - Stellen den steigenden Schneepegel dar.
 * "Christmas Time" Font - Dekoratives Element ohne Funtkion.
