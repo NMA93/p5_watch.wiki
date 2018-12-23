@@ -10,3 +10,4 @@ Die Uhr beinhaltet folgende Elemente:
 
 Klicke auf die Elemente um mehr über deren Funktion zu erfahren.
 
+Lizenz: [MIT](https://github.com/NMA93/p5_watch/blob/master/LICENSE)
