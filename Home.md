@@ -1,5 +1,5 @@
 # Christmas Time
-**Wie die Uhr genau funktioniert und wie sie gelesen wird**
+**Wie die Uhr genau funktioniert und wie sie gelesen wird.**
 
 Die Uhr beinhaltet folgende Elemente:
 *  [Sekunden](https://github.com/NMA93/p5_watch/wiki/01_Sekunden)- Dargestellt durch die Schneeflocken.
